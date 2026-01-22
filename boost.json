@@ -1,0 +1,17 @@
+{
+    "agents": [
+        "copilot"
+    ],
+    "editors": [
+        "claude_code",
+        "cursor",
+        "gemini",
+        "opencode",
+        "phpstorm",
+        "vscode"
+    ],
+    "guidelines": [
+        "laravel/fortify"
+    ],
+    "herd_mcp": true
+}

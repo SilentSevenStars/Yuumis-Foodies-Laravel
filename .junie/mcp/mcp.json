@@ -1,0 +1,20 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "C:\\xampp\\php\\php.exe",
+            "args": [
+                "C:\\laragon\\www\\food-delivery\\artisan",
+                "boost:mcp"
+            ]
+        },
+        "herd": {
+            "command": "C:\\xampp\\php\\php.exe",
+            "args": [
+                "C:/Users/josep/.config/herd/bin/herd-mcp.phar"
+            ],
+            "env": {
+                "SITE_PATH": "C:\\laragon\\www\\food-delivery"
+            }
+        }
+    }
+}
